@@ -1,0 +1,7 @@
+customer_id,company,weekly_logins_previous,weekly_logins_current,unresolved_bugs,billing_overdue_days,csat,renewal_days,csm_name,csm_email
+C-1001,Northstar Health,42,12,5,18,2.1,12,Aarav,aarav@example.com
+C-1002,BluePeak Finance,30,27,0,0,4.6,95,Meera,meera@example.com
+C-1003,UrbanCart,25,15,2,0,3.4,35,Rohan,rohan@example.com
+C-1004,CloudNest,50,48,1,7,4.0,8,Isha,isha@example.com
+C-1005,Vertex Logistics,18,4,4,32,1.8,20,Kabir,kabir@example.com
+C-1006,GreenGrid Energy,36,31,0,0,4.8,180,Anaya,anaya@example.com
