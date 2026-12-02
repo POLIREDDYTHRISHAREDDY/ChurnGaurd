@@ -1,3 +1,4 @@
+
 # ChurnGuard — SaaS Churn Early Warning Agent
 
 A transparent, rule-based customer-success agent built for the Ziro FDE @ Campus Round 3 assignment.
